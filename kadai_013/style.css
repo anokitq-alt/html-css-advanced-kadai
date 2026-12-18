@@ -58,4 +58,106 @@ PC用のスタイル
   #nav-pc>a:active {
     color: #0d0d0d;
   }
+
+
+/* スマホ用メニューボタンを非表示 */
+#menu-sp {
+  display: none;
+}
+
+/* スマホ用ナビゲーションを非表示 */
+#nav-sp {
+  display: none;
+}
+}
+
+/*====================
+ スマートフォン用のスタイル
+=====================*/
+@media screen and (max-width: 767px) {
+
+  body {
+    min-width: 375px;
+    margin: 0;
+  }
+
+  /* PC用ナビゲーション非表示 */
+  #nav-pc {
+    display: none;
+  }
+
+  /* ハンバーガーメニュー */
+  #menu-sp {
+    float: right;
+    padding: 0;
+  }
+
+  /* スマホ用ナビゲーション */
+  #nav-sp {
+    background-color: #ce933e;
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 100%;
+    display: none;
+    z-index: 100;
+  }
+
+  /* リストの左余白をなくす */
+  #nav-sp ul {
+    padding-left: 0;
+  }
+
+  /* リストのマーカーをなくす */
+  #nav-sp li {
+    list-style: none;
+  }
+
+  /* ×ボタン */
+  #close {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+  }
+
+  /* ナビゲーション用ロゴ */
+  #logo-sp {
+    margin: 80px 0 30px 20px;
+  }
+
+  /* ナビゲーションのリンク */
+  #nav-sp a {
+    display: block;
+  }
+
+  #nav-sp a:link {
+    color: #ffffff;
+  }
+
+  #nav-sp a:visited {
+    color: #ffffff;
+  }
+
+  #nav-sp a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  #nav-sp a:active {
+    color: #ffffff;
+  }
+
+  /* メニューの装飾 */
+  #nav-sp .menu {
+    text-decoration: none;
+    display: block;
+    margin: 0 20px 0 20px;
+    height: 44px;
+    font-size: 16px;
+    background-image: url("images/arrow.png");
+    background-repeat: no-repeat;
+    background-position: right top;
+  }
+
 }
